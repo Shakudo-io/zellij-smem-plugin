@@ -1,0 +1,15 @@
+[package]
+name = "zellij-smem-plugin"
+version = "0.1.0"
+authors = ["Shakudo"]
+edition = "2021"
+description = "A Zellij plugin that displays aggregated memory usage in a nice table format"
+license = "MIT"
+repository = "https://github.com/shakudo-io/zellij-smem-plugin"
+
+[dependencies]
+zellij-tile = "0.43.1"
+
+[profile.release]
+opt-level = "s"
+lto = true
